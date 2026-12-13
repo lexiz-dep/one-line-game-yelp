@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "★☆☆☆☆ He paused me mid-boss-fight to watch a tutorial, then came back and pressed jump into the lava — twice, confidently.";
+  "★☆☆☆☆ He calls me the chosen one, then walks me into the same trap eleven times and blames my hitbox.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
